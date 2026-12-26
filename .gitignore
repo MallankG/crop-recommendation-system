@@ -17,3 +17,10 @@ node_modules
 
 1.py
 yield_prediction.py
+# Next.js build output and cache
+.next/
+out/
+build/
+*.tsbuildinfo
+npm-debug.log*
+pnpm-debug.log*

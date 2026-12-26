@@ -390,7 +390,7 @@ export default function AnalysisPanel({
                       <p>
                         Mean NDVI: <span className="font-medium">{predictionResult.ndvi_mean.toFixed(4)}</span>
                       </p>
-w                      {typeof predictionResult.mean_evi === 'number' && (
+                      {typeof predictionResult.mean_evi === 'number' && (
                         <p>
                           Mean EVI: <span className="font-medium">{predictionResult.mean_evi.toFixed(4)}</span>
                         </p>
