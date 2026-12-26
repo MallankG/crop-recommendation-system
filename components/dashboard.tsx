@@ -4,11 +4,8 @@ import { useState, useEffect } from "react"
 import dynamic from "next/dynamic"
 import AnalysisPanel from "./analysis-panel"
 import Header from "./header"
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import type { PredictionResult } from "@/lib/types"
 import LoadingOverlay from "./loading-overlay"
-import { parseGeoJSON } from "@/lib/geojson-utils"
-import { v4 as uuidv4 } from "uuid"
 
 // Dynamically import the MapComponent to avoid SSR issues with Leaflet
 const MapComponent = dynamic(() => import("./map-component"), {
@@ -26,7 +23,6 @@ export default function Dashboard() {
   const [isLoading, setIsLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [savedRegions, setSavedRegions] = useState<{ id: string; coordinates: number[][] }[]>([])
-  const [activeTab, setActiveTab] = useState("single")
   const [backgroundTaskId, setBackgroundTaskId] = useState<string | null>(null)
   const [backgroundTaskInterval, setBackgroundTaskInterval] = useState<NodeJS.Timeout | null>(null)
   const [backgroundTaskStatus, setBackgroundTaskStatus] = useState<'processing' | 'lime_complete' | 'complete' | 'error' | null>(null)
