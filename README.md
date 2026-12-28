@@ -7,6 +7,8 @@ Live demo: https://crop-recommendation-system-research.vercel.app/
 This is the web dashboard for our research paper **"FASAL: Ensemble Crop Recommendation using Google Earth Engine and XAI"**, ICERECT 2025 (IEEE).
 Authors: Maithili Divecha, Mallank Gogri, Priyansh Shah, Lakshya Joshi, Savyasaachi Pandit, Neha Katre.
 
+![The dashboard: a world map to draw a field on, and an analysis panel with automatic or manual soil nutrient input](docs/images/map-and-analysis-panel.png)
+
 ## What it does
 
 - You draw a polygon (a closed shape) on a map to pick a region.
